@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#04070d" />
+  <title>Robi · Kasa Merkezi</title>
+</head>
+<body>
+  <div id="scene"></div>
+
+  <header id="hud">
+    <div class="marka">
+      <div class="logo"></div>
+      <div>
+        <b>ROBI · KASA MERKEZİ</b>
+        <span>BİLGİSAYARIN İÇİNE YOLCULUK</span>
+      </div>
+    </div>
+
+    <div id="hedef-serit"><span class="ok">◈</span><b id="hedef-yazi">Kasanın içine gir</b></div>
+
+    <div class="durum">
+      <div id="parca-noktalar" class="parca-noktalar"></div>
+      <div class="kutu"><small>SÜRE</small><b id="sure">00:00</b></div>
+      <button id="rapor-btn" class="btn-mini" data-act="final-test" hidden>RAPOR</button>
+      <button class="buton-ikon" data-act="yardim" title="Nasıl oynanır?">?</button>
+    </div>
+  </header>
+
+  <section id="gorev" class="cam"></section>
+
+  <div id="toast"></div>
+  <div id="overlay" class="overlay"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
